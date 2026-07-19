@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wildflour Bakehouse - Sweet Delight, Baked with Love</title>
+    <meta
+      name="description"
+      content="Wildflour Bakehouse - premium handcrafted cookies, doughnuts, pastries and cakes baked fresh daily with real, warm ingredients."
+    />
+
+    <link rel="icon" type="image/png" href="./assets/favicon.png" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            screens: {
+              xs: "400px",
+            },
+            colors: {
+              choc: "#3E2723",
+              chocLight: "#6B4A3F",
+              cream: "#FFF8F0",
+              gold: "#F4A934",
+              orange: "#F2784B",
+              beige: "#F5E6D3",
+              pink: "#FADCE0",
+              skyblue: "#DCEBF5",
+              paleyellow: "#FDF0D5",
+              peach: "#FBE0CE",
+            },
+            fontFamily: {
+              display: ["Fredoka", "sans-serif"],
+              body: ["Nunito", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <link rel="stylesheet" href="./styles/style.css" />
+  </head>
+  <body class="font-body text-choc bg-cream antialiased">
+    <!-- ============ STICKY NAVIGATION ============ -->
+    <header class="site-header">
+      <div
+        class="max-w-7xl mx-auto flex items-center justify-between gap-2 px-4 xs:px-5 sm:px-8 py-3 sm:py-4"
+      >
+        <a
+          href="#home"
+          class="font-display text-lg xs:text-xl sm:text-2xl font-600 text-choc tracking-tight flex items-center gap-1.5 xs:gap-2 min-w-0 shrink-0"
+        >
+          <span class="logo-crumb" aria-hidden="true"></span>
+          <span class="whitespace-nowrap"
+            >wildflour<span class="text-orange">.co</span></span
+          >
+        </a>
+
+        <nav
+          class="hidden lg:flex items-center gap-9 font-display text-[15px] tracking-wide"
+          aria-label="Primary"
+        >
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#story" class="nav-link">About Us</a>
+          <a href="#menu" class="nav-link">Products</a>
+          <a href="#categories" class="nav-link">Recipes</a>
+          <a href="#footer" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-1.5 xs:gap-3 sm:gap-5 shrink-0">
+          <button class="icon-btn hidden sm:flex" aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+          <button class="icon-btn hidden sm:flex" aria-label="View cart">
+            <i class="fa-solid fa-bag-shopping"></i>
+          </button>
+          <a href="#footer" class="btn-primary">
+            <span class="xs:hidden">Book</span>
+            <span class="hidden xs:inline">Book a Table</span>
+          </a>
+          <label
+            class="lg:hidden icon-btn icon-btn-sm menu-toggle-label"
+            for="menuToggle"
+            aria-label="Open menu"
+          >
+            <i class="fa-solid fa-bars"></i>
+          </label>
+        </div>
+      </div>
+      <input
+        type="checkbox"
+        id="menuToggle"
+        class="menu-toggle-checkbox"
+        aria-hidden="true"
+      />
+      <nav class="mobile-menu lg:hidden" aria-label="Mobile">
+        <a href="#home"
+          ><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a
+        >
+        <a href="#story"
+          ><i class="fa-solid fa-user-group" aria-hidden="true"></i> About Us</a
+        >
+        <a href="#menu"
+          ><i class="fa-solid fa-cookie-bite" aria-hidden="true"></i>
+          Products</a
+        >
+        <a href="#categories"
+          ><i class="fa-solid fa-book-open" aria-hidden="true"></i> Recipes</a
+        >
+        <a href="#footer"
+          ><i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact</a
+        >
+      </nav>
+    </header>
+
+    <main>
+      <!-- ============ HERO BANNER ============ -->
+      <section id="home" class="hero-section">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-8 sm:pt-12">
+          <div class="hero-card">
+            <div class="hero-decor hero-decor-1" aria-hidden="true">
+              <i class="fa-solid fa-cookie"></i>
+            </div>
+            <div class="hero-decor hero-decor-2" aria-hidden="true">
+              <i class="fa-solid fa-heart"></i>
+            </div>
+            <div class="hero-sparkles" aria-hidden="true"></div>
+
+            <div class="hero-grid">
+              <div class="hero-copy">
+                <p class="eyebrow">
+                  <i class="fa-solid fa-sparkles"></i> Fresh from our ovens,
+                  daily
+                </p>
+                <h1 class="hero-title">
+                  Sweet<br />
+                  <span class="text-gold">Delight!</span>
+                </h1>
+                <p class="hero-sub">
+                  From warm breads to delightful pastries, made with love and
+                  the finest ingredients &dash; baked slow, shared fast.
+                </p>
+                <div class="hero-actions">
+                  <div class="rating-pill">
+                    <i class="fa-solid fa-star"></i> 4.9
+                    <span class="opacity-60">· since 1998</span>
+                  </div>
+                  <a href="#menu" class="btn-primary btn-lg"
+                    >Order Now <i class="fa-solid fa-arrow-right ml-1"></i
+                  ></a>
+                </div>
+                <div class="hero-dots" aria-hidden="true">
+                  <span class="dot"></span><span class="dot active"></span
+                  ><span class="dot"></span>
+                </div>
+              </div>
+
+              <div class="hero-media">
+                <div class="hero-img-wrap">
+                  <img
+                    src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=1200&q=80&auto=format&fit=crop"
+                    alt="A giant warm chocolate chip cookie with melted chocolate drizzle and berries on top"
+                    class="hero-img"
+                    loading="eager"
+                    width="640"
+                    height="640"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="drip-divider" aria-hidden="true">
+          <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+            <path
+              d="M0,0 L1440,0 L1440,20 C1320,55 1200,10 1080,30 C960,50 840,5 720,25 C600,45 480,8 360,28 C240,48 120,12 0,32 Z"
+            ></path>
+          </svg>
+        </div>
+      </section>
+
+      <!-- ============ FEATURE CARDS ============ -->
+      <section class="section-pad">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+            <article class="feature-card" style="--card-bg: #fbe0ce">
+              <div class="feature-icon" style="--icon-bg: #3e2723">
+                <i class="fa-solid fa-cookie-bite"></i>
+              </div>
+              <h3>Premium Ingredients</h3>
+              <p>
+                We use only the best natural ingredients, sourced with care.
+              </p>
+            </article>
+            <article class="feature-card" style="--card-bg: #fadce0">
+              <div class="feature-icon" style="--icon-bg: #f2784b">
+                <i class="fa-solid fa-fire-burner"></i>
+              </div>
+              <h3>Baked Fresh Daily</h3>
+              <p>
+                Every item is baked fresh each morning, right before your eyes.
+              </p>
+            </article>
+            <article class="feature-card" style="--card-bg: #dcebf5">
+              <div class="feature-icon" style="--icon-bg: #f2784b">
+                <i class="fa-solid fa-heart"></i>
+              </div>
+              <h3>Made With Love</h3>
+              <p>Passion and love go into every bite of every bake.</p>
+            </article>
+            <article class="feature-card" style="--card-bg: #fdf0d5">
+              <div class="feature-icon" style="--icon-bg: #3e2723">
+                <i class="fa-solid fa-leaf"></i>
+              </div>
+              <h3>100% Natural &amp; Healthy</h3>
+              <p>Good for you, good for life &dash; simple, honest recipes.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ OFFER BANNER + TODAY'S SPECIAL ============ -->
+      <section class="section-pad">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+          <div class="grid lg:grid-cols-5 gap-5 sm:gap-6">
+            <div class="offer-banner lg:col-span-3">
+              <div class="offer-copy">
+                <p class="offer-tag">Limited Time Offer</p>
+                <h3 class="offer-title">
+                  20% OFF<br /><span>on your first order</span>
+                </h3>
+                <p class="offer-sub">
+                  Enjoy 20% discount on your first bite. Taste the love in every
+                  order.
+                </p>
+                <a href="#menu" class="btn-secondary"
+                  >Claim Discount <i class="fa-solid fa-arrow-right ml-1"></i
+                ></a>
+              </div>
+              <div class="offer-media">
+                <img
+                  src="https://images.unsplash.com/photo-1714630011903-77155c14028e?w=900&q=80&auto=format&fit=crop"
+                  alt="Stack of three glazed doughnuts with pink and chocolate frosting and sprinkles"
+                  loading="lazy"
+                  width="500"
+                  height="500"
+                />
+              </div>
+            </div>
+
+            <div class="special-card lg:col-span-2">
+              <h3 class="special-title">
+                <i class="fa-solid fa-bell-concierge"></i> Today's Special
+              </h3>
+              <ul class="special-list">
+                <li>
+                  <img
+                    src="https://images.unsplash.com/photo-1688577727939-3c065e99890b?w=200&q=80&auto=format&fit=crop"
+                    alt="Slice of chocolate brownie"
+                    loading="lazy"
+                    width="56"
+                    height="56"
+                  />
+                  <span class="grow"
+                    ><strong>Chocolate Brownie</strong><br /><span
+                      class="opacity-70 text-sm"
+                      >Rich, fudgy, unforgettable</span
+                    ></span
+                  >
+                  <span class="price">Rs 499</span>
+                </li>
+                <li>
+                  <img
+                    src="https://images.unsplash.com/photo-1714630011903-77155c14028e?w=200&q=80&auto=format&fit=crop"
+                    alt="Cream-filled doughnut with sprinkles"
+                    loading="lazy"
+                    width="56"
+                    height="56"
+                  />
+                  <span class="grow"
+                    ><strong>Cream Doughnut</strong><br /><span
+                      class="opacity-70 text-sm"
+                      >Light, fluffy, glazed</span
+                    ></span
+                  >
+                  <span class="price">Rs 249</span>
+                </li>
+                <li>
+                  <img
+                    src="https://images.unsplash.com/photo-1659549591823-c6efec55b82f?w=200&q=80&auto=format&fit=crop"
+                    alt="Berry cupcake with frosting"
+                    loading="lazy"
+                    width="56"
+                    height="56"
+                  />
+                  <span class="grow"
+                    ><strong>Berry Cupcake</strong><br /><span
+                      class="opacity-70 text-sm"
+                      >Sweet berries, soft crumb</span
+                    ></span
+                  >
+                  <span class="price">Rs 189</span>
+                </li>
+              </ul>
+              <a href="#menu" class="btn-primary w-full text-center"
+                >View All Menu</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CATEGORIES SECTION ============ -->
+      <section id="categories" class="section-pad">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">
+                <i class="fa-solid fa-wand-magic-sparkles"></i> Handpicked for
+                you
+              </p>
+              <h2 class="section-title">
+                Explore Our<br />Delicious Creations
+              </h2>
+            </div>
+            <a href="#menu" class="btn-outline"
+              >View All <i class="fa-solid fa-arrow-right ml-1"></i
+            ></a>
+          </div>
+
+          <div class="cat-grid">
+            <a href="#menu" class="cat-item">
+              <span class="cat-circle" style="--ring: #fadce0"
+                ><img
+                  src="https://images.unsplash.com/photo-1659549591823-c6efec55b82f?w=300&q=80&auto=format&fit=crop"
+                  alt="Frosted cupcake"
+                  loading="lazy"
+                  width="120"
+                  height="120"
+              /></span>
+              <span>Cupcakes</span>
+            </a>
+            <a href="#menu" class="cat-item">
+              <span class="cat-circle" style="--ring: #3e2723"
+                ><img
+                  src="https://images.unsplash.com/photo-1688577727939-3c065e99890b?w=300&q=80&auto=format&fit=crop"
+                  alt="Stacked brownies"
+                  loading="lazy"
+                  width="120"
+                  height="120"
+              /></span>
+              <span>Brownies</span>
+            </a>
+            <a href="#menu" class="cat-item">
+              <span class="cat-circle" style="--ring: #fbe0ce"
+                ><img
+                  src="https://images.unsplash.com/photo-1714630011903-77155c14028e?w=300&q=80&auto=format&fit=crop"
+                  alt="Glazed doughnuts"
+                  loading="lazy"
+                  width="120"
+                  height="120"
+              /></span>
+              <span>Doughnuts</span>
+            </a>
+            <a href="#menu" class="cat-item">
+              <span class="cat-circle" style="--ring: #fdf0d5"
+                ><img
+                  src="https://images.unsplash.com/photo-1687722157890-9f58d5cd26d4?w=300&q=80&auto=format&fit=crop"
+                  alt="Assorted pastries"
+                  loading="lazy"
+                  width="120"
+                  height="120"
+              /></span>
+              <span>Pastries</span>
+            </a>
+            <a href="#menu" class="cat-item">
+              <span class="cat-circle" style="--ring: #dcebf5"
+                ><img
+                  src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=300&q=80&auto=format&fit=crop"
+                  alt="Chocolate chip cookies"
+                  loading="lazy"
+                  width="120"
+                  height="120"
+              /></span>
+              <span>Cookies</span>
+            </a>
+            <a href="#menu" class="cat-item">
+              <span class="cat-circle" style="--ring: #fadce0"
+                ><img
+                  src="https://images.unsplash.com/photo-1475855841503-917d97ca77b4?w=300&q=80&auto=format&fit=crop"
+                  alt="Fresh baked muffins"
+                  loading="lazy"
+                  width="120"
+                  height="120"
+              /></span>
+              <span>Muffins</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ OUR STORY ============ -->
+      <section id="story" class="section-pad">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+          <div class="story-grid">
+            <div class="story-copy">
+              <p class="eyebrow">
+                <i class="fa-solid fa-heart"></i> Our Journey
+              </p>
+              <h2 class="section-title">
+                Our Story, <span class="highlight-chip">Baked</span><br />with
+                Love
+              </h2>
+              <p class="story-text">
+                Since our first loaf came out of the oven, we've been dedicated
+                to bringing you fresh, wholesome, and delicious baked goods.
+                Every recipe is made from scratch using premium ingredients and
+                lots of love &dash; passed down, tasted, and perfected one batch
+                at a time.
+              </p>
+              <a href="#footer" class="btn-primary"
+                >Learn More <i class="fa-solid fa-arrow-right ml-1"></i
+              ></a>
+            </div>
+            <div class="story-media">
+              <img
+                src="https://images.unsplash.com/photo-1758874960576-9604b7cd1ee5?w=1000&q=80&auto=format&fit=crop"
+                alt="A mother and daughter baking together in a warm home kitchen"
+                loading="lazy"
+                width="600"
+                height="600"
+              />
+              <span class="story-badge">Freshly Baked<br />Everyday</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ BAKERY IMAGE SHOWCASE ============ -->
+      <section class="section-pad">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+          <div class="showcase-grid">
+            <div class="showcase-item showcase-tall">
+              <img
+                src="https://images.unsplash.com/photo-1567042661848-7161ce446f85?w=900&q=80&auto=format&fit=crop"
+                alt="Warm crusty artisan bread held fresh from the oven"
+                loading="lazy"
+                width="500"
+                height="700"
+              />
+              <div class="showcase-caption">
+                <i class="fa-solid fa-bread-slice"></i> Baked with tradition
+              </div>
+            </div>
+            <div class="showcase-item">
+              <img
+                src="https://images.unsplash.com/photo-1687722157890-9f58d5cd26d4?w=900&q=80&auto=format&fit=crop"
+                alt="Assorted pastries displayed in the bakery case"
+                loading="lazy"
+                width="700"
+                height="480"
+              />
+              <div class="showcase-caption">
+                <i class="fa-solid fa-store"></i> A shelf full of temptation
+              </div>
+            </div>
+            <div class="showcase-item">
+              <img
+                src="https://images.unsplash.com/photo-1688577727939-3c065e99890b?w=900&q=80&auto=format&fit=crop"
+                alt="Stacked chocolate brownies"
+                loading="lazy"
+                width="700"
+                height="480"
+              />
+              <div class="showcase-caption">
+                <i class="fa-solid fa-mug-hot"></i> Perfect with your coffee
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ MENU HIGHLIGHTS ============ -->
+      <section id="menu" class="section-pad">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+          <div class="menu-panel">
+            <div class="menu-copy">
+              <p class="eyebrow eyebrow-light">
+                <i class="fa-solid fa-utensils"></i> Crafted Menus
+              </p>
+              <h2 class="section-title text-cream">
+                Crafted Menus for Every
+                <span class="highlight-chip-dark">Moment</span>
+              </h2>
+              <ul class="menu-points">
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <div>
+                    <strong>Morning Bakes</strong><br /><span
+                      >Croissants, muffins &amp; sourdough, hot from the
+                      oven.</span
+                    >
+                  </div>
+                </li>
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <div>
+                    <strong>Signature Cakes</strong><br /><span
+                      >Layered, frosted, and made for celebrations.</span
+                    >
+                  </div>
+                </li>
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <div>
+                    <strong>Sweet Treats</strong><br /><span
+                      >Cookies, brownies and cupcakes for everyday joy.</span
+                    >
+                  </div>
+                </li>
+              </ul>
+              <a href="#footer" class="btn-primary"
+                >Explore Menu <i class="fa-solid fa-arrow-right ml-1"></i
+              ></a>
+            </div>
+            <div class="menu-media">
+              <img
+                src="https://images.unsplash.com/photo-1714630011903-77155c14028e?w=800&q=80&auto=format&fit=crop"
+                alt="Stacked assortment of glazed doughnuts"
+                loading="lazy"
+                width="480"
+                height="620"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ STATISTICS ============ -->
+      <section class="section-pad-sm">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+          <div class="stats-grid">
+            <div class="stat-item">
+              <span class="stat-num">24<span class="text-gold">+</span></span>
+              <span class="stat-label">Years of Baking</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">120<span class="text-gold">+</span></span>
+              <span class="stat-label">Signature Recipes</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">18<span class="text-gold">k+</span></span>
+              <span class="stat-label">Happy Customers</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">4.9<span class="text-gold">★</span></span>
+              <span class="stat-label">Average Rating</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TESTIMONIALS ============ -->
+      <section class="section-pad">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-14">
+            <p class="eyebrow justify-center">
+              <i class="fa-solid fa-comment-heart"></i> Testimonials
+            </p>
+            <h2 class="section-title">
+              Sweet Words from Our <span class="highlight-chip">Community</span>
+            </h2>
+            <p class="opacity-70 mt-3">
+              We're proud to be loved by our customers &dash; here's what they
+              have to say.
+            </p>
+          </div>
+
+          <div class="testi-grid">
+            <article class="testi-card">
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p>
+                &ldquo;The chocolate chip cookies are unreal &dash; warm, gooey,
+                and gone within minutes of walking in the door.&rdquo;
+              </p>
+              <div class="testi-person">
+                <img
+                  src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=200&q=80&auto=format&fit=crop"
+                  alt="Portrait of Sarah, a smiling customer"
+                  loading="lazy"
+                  width="52"
+                  height="52"
+                />
+                <span
+                  ><strong>Sarah M.</strong><br /><span
+                    class="opacity-60 text-sm"
+                    >Regular Customer</span
+                  ></span
+                >
+              </div>
+            </article>
+            <article class="testi-card">
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p>
+                &ldquo;I order the berry cupcakes for every birthday in my
+                family now. Consistently soft, sweet, and beautifully
+                made.&rdquo;
+              </p>
+              <div class="testi-person">
+                <img
+                  src="https://images.unsplash.com/photo-1592621385612-4d7129426394?w=200&q=80&auto=format&fit=crop"
+                  alt="Portrait of Priya, a smiling customer"
+                  loading="lazy"
+                  width="52"
+                  height="52"
+                />
+                <span
+                  ><strong>Zunaira R.</strong><br /><span
+                    class="opacity-60 text-sm"
+                    >Loyal Member</span
+                  ></span
+                >
+              </div>
+            </article>
+            <article class="testi-card">
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star-half-stroke"></i>
+              </div>
+              <p>
+                &ldquo;Their sourdough reminds me of my grandmother's bread.
+                Honest ingredients you can actually taste.&rdquo;
+              </p>
+              <div class="testi-person">
+                <img
+                  src="https://images.unsplash.com/photo-1531339413195-cc6c17163974?w=200&q=80&auto=format&fit=crop"
+                  alt="Portrait of Robert, a smiling customer"
+                  loading="lazy"
+                  width="52"
+                  height="52"
+                />
+                <span
+                  ><strong>Wilson J.</strong><br /><span
+                    class="opacity-60 text-sm"
+                    >Weekend Regular</span
+                  ></span
+                >
+              </div>
+            </article>
+            <article class="testi-card">
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p>
+                &ldquo;Booked a table for our anniversary and the whole
+                experience &dash; smell, service, cake &dash; was pure
+                delight.&rdquo;
+              </p>
+              <div class="testi-person">
+                <img
+                  src="https://images.unsplash.com/photo-1601233749202-95d04d5b3c00?w=200&q=80&auto=format&fit=crop"
+                  alt="Portrait of James, a smiling customer"
+                  loading="lazy"
+                  width="52"
+                  height="52"
+                />
+                <span
+                  ><strong>Zaviyar A.</strong><br /><span
+                    class="opacity-60 text-sm"
+                    >First-time Visitor</span
+                  ></span
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer id="footer" class="site-footer">
+      <div class="footer-top">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 py-8 sm:py-10">
+          <div class="footer-badges">
+            <div class="fb-item">
+              <i class="fa-solid fa-truck-fast"></i
+              ><span
+                >Fast Delivery<br /><span class="opacity-70 font-normal"
+                  >At Your Doorstep</span
+                ></span
+              >
+            </div>
+            <div class="fb-item">
+              <i class="fa-solid fa-lock"></i
+              ><span
+                >Secure Payment<br /><span class="opacity-70 font-normal"
+                  >100% Protected</span
+                ></span
+              >
+            </div>
+            <div class="fb-item">
+              <i class="fa-solid fa-heart-circle-check"></i
+              ><span
+                >100% Fresh<br /><span class="opacity-70 font-normal"
+                  >&amp; Tasty</span
+                ></span
+              >
+            </div>
+            <div class="fb-item">
+              <i class="fa-solid fa-headset"></i
+              ><span
+                >24/7 Support<br /><span class="opacity-70 font-normal"
+                  >Customer Care</span
+                ></span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 py-12 sm:py-16">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a
+              href="#home"
+              class="font-display text-2xl font-600 text-cream flex items-center gap-2 mb-3"
+            >
+              <span
+                class="logo-crumb logo-crumb-light"
+                aria-hidden="true"
+              ></span>
+              wildflour<span class="text-gold">.co</span>
+            </a>
+            <p class="opacity-70 max-w-xs">
+              Warm, honest baking &dash; made fresh every single morning for our
+              neighborhood.
+            </p>
+            <div class="footer-social">
+              <a href="#" aria-label="Facebook"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a href="#" aria-label="Instagram"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" aria-label="Pinterest"
+                ><i class="fa-brands fa-pinterest-p"></i
+              ></a>
+            </div>
+          </div>
+
+          <div>
+            <h4>Quick Links</h4>
+            <a href="#home">Home</a>
+            <a href="#story">About Us</a>
+            <a href="#categories">Recipes</a>
+            <a href="#footer">Contact</a>
+          </div>
+          <div>
+            <h4>Support</h4>
+            <a href="#footer">FAQ</a>
+            <a href="#footer">Delivery Info</a>
+            <a href="#footer">Terms of Service</a>
+            <a href="#footer">Privacy Policy</a>
+          </div>
+          <div>
+            <h4>Visit Us</h4>
+            <p class="opacity-70">
+              <i class="fa-solid fa-location-dot mr-2"></i>Shop 08, Plaza 33,
+              F-10 Markaz, <br />
+              &emsp; Islamabad, ICT 44000, Pakistan
+            </p>
+            <p class="opacity-70">
+              <i class="fa-solid fa-phone mr-2"></i>051-843-7777
+            </p>
+            <p class="opacity-70">
+              <i class="fa-solid fa-envelope mr-2"></i>hello@wildflour.co
+            </p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2003-2026 wildflour.co. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
