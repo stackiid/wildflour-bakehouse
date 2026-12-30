@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /wildflour-bakehouse/
+
+Sitemap: https://stackiid.github.io/wildflour-bakehouse/sitemap.xml
